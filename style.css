@@ -1,0 +1,30 @@
+h2{ 
+ color: azure;
+}
+
+body {
+  background-color: grey;
+  font-family: Arial;
+  margin: 40px;
+}
+
+input {
+  padding: 6px;
+  width: 250px;
+}
+
+button {
+  padding: 6px 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+ul {
+  color: aliceblue;
+  list-style: none; /* Remove default bullets */
+  padding-left: 0;
+}
+
+li {
+  margin: 10px 0;
+}
